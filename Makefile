@@ -1,2 +1,2 @@
 sidebar:
-	github-wiki-sidebar --silent
+	github-wiki-sidebar --silent --git-push
