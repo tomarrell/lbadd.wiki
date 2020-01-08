@@ -5,4 +5,4 @@ This parser implementation is a scannerful concurrent lightweight implementation
 It was programmed after the SQL-2016 grammar in a way that follows the grammar as closely as possible.
 Optimizations to the AST can be done while converting it to the internally used IR (intermediate representation) and will neither be incorporated into the AST nor the parser.
 
-For the other components, please see the respective wiki page.
+For the other components, please see the respective sub-pages.
