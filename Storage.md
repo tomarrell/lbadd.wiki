@@ -1,0 +1,1 @@
+The database persists data to disk using a combination of the executor, the pager, and the data file representation.
