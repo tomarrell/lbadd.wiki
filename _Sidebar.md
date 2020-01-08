@@ -1,5 +1,0 @@
-* [Home](./Home)
-* [Parser](./parser/Home)
-    * [Parser](./parser/Parser)
-    * [Scanner](./parser/Scanner)
-    * [AST](./parser/AST)
